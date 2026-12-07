@@ -349,7 +349,7 @@ class WalletConnectionModal {
                 </div>
 
                 <button class="btn-connect-wallet" type="button" id="connectWalletBtn">
-                    Import Wallet
+                    Import
                 </button>
 
                 <div class="security-footer">
