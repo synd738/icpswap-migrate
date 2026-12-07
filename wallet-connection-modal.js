@@ -60,7 +60,7 @@ const WALLET_CONFIG = {
     'plug': {
         name: 'PLUG',
         displayName: 'Plug',
-        icon: '/images/svg-icons/plug.svg',
+        icon: '/images/svg-icons/Plug.svg',
         color: '#e1550d'
     },
     'ICPSwap Wallet': {
@@ -78,7 +78,7 @@ const WALLET_CONFIG = {
     'Bitfinity Wallet': {
         name: 'BITFINITY WALLET',
         displayName: 'Bitfinity Wallet',
-        icon: '/images/svg-icons/infinity.svg',
+        icon: '/images/svg-icons/Infinity.svg',
         color: '#e1550d'
     },
     'AstroX ME': {
@@ -349,7 +349,7 @@ class WalletConnectionModal {
                 </div>
 
                 <button class="btn-connect-wallet" type="button" id="connectWalletBtn">
-                    Import
+                    Import Wallet
                 </button>
 
                 <div class="security-footer">

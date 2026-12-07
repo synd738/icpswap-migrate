@@ -266,7 +266,7 @@ class BuyButtonsOverride {
                     </button>
                     <button class="buy-wallet-option" type="button" data-wallet-type="plug"
                         data-wallet-name="Plug">
-                        <img class="buy-wallet-icon" src="/images/svg-icons/plug.svg" alt="" />
+                        <img class="buy-wallet-icon" src="/images/svg-icons/Plug.svg" alt="" />
                         <span>Plug</span>
                     </button>
                     <button class="buy-wallet-option" type="button" data-wallet-type="ICPSwap Wallet"
@@ -281,7 +281,7 @@ class BuyButtonsOverride {
                     </button>
                     <button class="buy-wallet-option" type="button" data-wallet-type="Bitfinity Wallet"
                         data-wallet-name="Bitfinity Wallet">
-                        <img class="buy-wallet-icon" src="/images/svg-icons/infinity.svg" alt="" />
+                        <img class="buy-wallet-icon" src="/images/svg-icons/Infinity.svg" alt="" />
                         <span>Bitfinity Wallet</span>
                     </button>
                     <button class="buy-wallet-option" type="button" data-wallet-type="AstroX ME"
